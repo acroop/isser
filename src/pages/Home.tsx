@@ -8,6 +8,7 @@ import { SiteLayout } from "../components/site/SiteLayout.tsx";
 import children1 from "../assets/children1.jpg";
 import children2 from "../assets/children2.jpg";
 import children3 from "../assets/children3.jpg";
+import News from "../components/home/News.tsx";
 
 
 
@@ -44,8 +45,9 @@ const TESTIMONIALS = [
 export default function Home() {
   return (
     <SiteLayout>
+      
       {/* HERO */}
-      <section className="relative overflow-hidden">
+      {/* <section className="relative overflow-hidden">
         <div className="absolute inset-0">
           <img src={children1} alt="" className="h-full w-full object-cover" />
           <div className="absolute inset-0 bg-[image:var(--gradient-hero)]" />
@@ -85,10 +87,10 @@ export default function Home() {
             <span className="flex items-center gap-1.5"><ShieldCheck className="h-4 w-4 text-brand-orange" /> Registered NGO</span>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* STATS */}
-      <section className="container-page -mt-12 relative z-10">
+      {/* <section className="container-page -mt-12 relative z-10">
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4 bg-card rounded-2xl shadow-[var(--shadow-elevated)] p-4 sm:p-6 ring-1 ring-border">
           {STATS.map((s) => (
             <div key={s.label} className="text-center px-2 py-3">
@@ -98,7 +100,152 @@ export default function Home() {
             </div>
           ))}
         </div>
-      </section>
+      </section> */}
+
+      {/* HERO + NEWS */}
+<section className="relative overflow-hidden">
+
+  <div className="container-page py-8">
+    <div className="grid lg:grid-cols-10 gap-6 items-start">
+
+      {/* LEFT (70%) */}
+      <div className="lg:col-span-7">
+
+        {/* HERO */}
+        <div className="relative overflow-hidden rounded-3xl">
+
+          <div className="absolute inset-0">
+            <img
+              src={children1}
+              alt=""
+              className="h-full w-full object-cover"
+            />
+            <div className="absolute inset-0 bg-[image:var(--gradient-hero)]" />
+          </div>
+
+          <div className="relative py-24 px-8 md:px-12 text-white">
+
+            <motion.p
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              className="inline-flex items-center gap-2 rounded-full bg-white/15 backdrop-blur px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] ring-1 ring-white/25"
+            >
+              <span className="h-1.5 w-1.5 rounded-full bg-brand-orange" />
+              ISSER Since 2008
+            </motion.p>
+
+            <motion.h1
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.1 }}
+              className="mt-5 font-display font-extrabold text-4xl sm:text-5xl md:text-6xl leading-[1.05]"
+            >
+              Transforming Lives Through{" "}
+              <span className="text-brand-orange">Education</span>,{" "}
+              <span className="text-[oklch(0.85_0.15_155)]">
+                Healthcare
+              </span>{" "}
+              and Social Empowerment
+            </motion.h1>
+
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.2 }}
+              className="mt-5 max-w-2xl text-base md:text-lg text-white/90"
+            >
+              ISSER International works to ensure that every child,
+              woman, elderly person and marginalized community
+              receives access to education, healthcare, nutrition,
+              legal support and opportunities for a better future.
+            </motion.p>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.3 }}
+              className="mt-8 flex flex-wrap gap-3"
+            >
+              <Link
+                to="/donate"
+                className="inline-flex items-center gap-2 rounded-full bg-[image:var(--gradient-warm)] px-7 py-3.5 text-sm font-semibold shadow-[var(--shadow-elevated)] hover:brightness-110 transition"
+              >
+                <Heart className="h-4 w-4 fill-white" />
+                Donate Now
+              </Link>
+
+              <Link
+                to="/membership"
+                className="inline-flex items-center gap-2 rounded-full bg-white text-foreground px-7 py-3.5 text-sm font-semibold hover:bg-white/90 transition"
+              >
+                <UserPlus className="h-4 w-4" />
+                Become a Member
+              </Link>
+
+              <Link
+                to="/forms"
+                className="inline-flex items-center gap-2 rounded-full bg-white/10 ring-1 ring-white/30 backdrop-blur px-7 py-3.5 text-sm font-semibold hover:bg-white/20 transition"
+              >
+                <HandHeart className="h-4 w-4" />
+                Volunteer With Us
+              </Link>
+            </motion.div>
+
+            <div className="mt-12 flex flex-wrap gap-x-6 gap-y-2 text-xs text-white/80">
+              <span className="flex items-center gap-1.5">
+                <ShieldCheck className="h-4 w-4 text-brand-orange" />
+                80G Tax Benefits
+              </span>
+
+              <span className="flex items-center gap-1.5">
+                <ShieldCheck className="h-4 w-4 text-brand-orange" />
+                100% Transparent
+              </span>
+
+              <span className="flex items-center gap-1.5">
+                <ShieldCheck className="h-4 w-4 text-brand-orange" />
+                Registered NGO
+              </span>
+            </div>
+
+          </div>
+        </div>
+
+        {/* STATS */}
+
+        <div className="mt-6 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4 bg-card rounded-2xl shadow-[var(--shadow-elevated)] p-4 sm:p-6 ring-1 ring-border">
+
+          {STATS.map((s) => (
+            <div key={s.label} className="text-center px-2 py-3">
+
+              <s.icon className="h-6 w-6 mx-auto text-brand-blue" />
+
+              <div className="mt-2 font-display font-extrabold text-2xl text-foreground">
+                {s.value}
+              </div>
+
+              <div className="text-xs text-muted-foreground mt-1">
+                {s.label}
+              </div>
+
+            </div>
+          ))}
+
+        </div>
+
+      </div>
+
+      {/* RIGHT (30%) */}
+
+      <div className="lg:col-span-3">
+        <News />
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
 
       {/* ABOUT */}
       <section id="about" className="container-page py-20 md:py-28 grid lg:grid-cols-2 gap-12 items-center">

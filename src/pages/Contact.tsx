@@ -22,9 +22,9 @@ export default function Contact() {
       <section className="container-page py-16 grid lg:grid-cols-[1fr_1.2fr] gap-8">
         <div className="space-y-4">
           <Info icon={MapPin} title="Address" body="Habra, North 24 Parganas, West Bengal, India" />
-          <Info icon={Phone} title="Phone" body="+91 00000 00000" />
+          <Info icon={Phone} title="Phone" body="+91 98045 75365" />
           <Info icon={Mail} title="Email" body="info@isser.org" />
-          <a href="https://wa.me/910000000000" className="flex items-center gap-3 rounded-2xl bg-brand-green text-white p-5 hover:brightness-110 transition">
+          <a href="https://wa.me/919804575365" className="flex items-center gap-3 rounded-2xl bg-brand-green text-white p-5 hover:brightness-110 transition">
             <MessageCircle className="h-6 w-6" />
             <div>
               <div className="font-bold">WhatsApp Us</div>

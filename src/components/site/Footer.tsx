@@ -32,7 +32,7 @@ export function Footer() {
           <h4 className="font-display font-bold text-white">Contact</h4>
           <ul className="mt-4 space-y-3 text-sm text-white/75">
             <li className="flex gap-2"><MapPin className="h-4 w-4 mt-0.5 text-brand-orange" /> Habra, North 24 Parganas, West Bengal, India</li>
-            <li className="flex gap-2"><Phone className="h-4 w-4 mt-0.5 text-brand-orange" /> +91 00000 00000</li>
+            <li className="flex gap-2"><Phone className="h-4 w-4 mt-0.5 text-brand-orange" /> +91 98045 75365</li>
             <li className="flex gap-2"><Mail className="h-4 w-4 mt-0.5 text-brand-orange" /> info@isser.org</li>
           </ul>
           <div className="mt-5 flex gap-2">

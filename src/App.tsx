@@ -9,6 +9,8 @@ import Forms from "./pages/Forms.tsx";
 import Gallery from "./pages/Gallery.tsx";
 import Membership from "./pages/Membership.tsx";
 import Programs from "./pages/Programs.tsx";
+import Events from "./pages/Events";
+import Archives from "./pages/Archives";
 
 export default function App() {
   return (
@@ -20,6 +22,8 @@ export default function App() {
       <Route path="/donate" element={<Donate />} />
       <Route path="/forms" element={<Forms />} />
       <Route path="/gallery" element={<Gallery />} />
+      <Route path="/events" element={<Events />} />
+      <Route path="/archives" element={<Archives />} />
       <Route path="/membership" element={<Membership />} />
       <Route path="/programs" element={<Programs />} />
     </Routes>
