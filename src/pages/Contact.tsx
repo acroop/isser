@@ -21,9 +21,9 @@ export default function Contact() {
 
       <section className="container-page py-16 grid lg:grid-cols-[1fr_1.2fr] gap-8">
         <div className="space-y-4">
-          <Info icon={MapPin} title="Address" body="Habra, North 24 Parganas, West Bengal, India" />
+          <Info icon={MapPin} title="Address" body="Sayak Bhavan, Saharpur (Vidyasagar Lane), P.O: Jugberia, Kolkata-700110 " />
           <Info icon={Phone} title="Phone" body="+91 98045 75365" />
-          <Info icon={Mail} title="Email" body="info@isser.org" />
+          <Info icon={Mail} title="Email" body="isserkolkata@gmail.com," />
           <a href="https://wa.me/919804575365" className="flex items-center gap-3 rounded-2xl bg-brand-green text-white p-5 hover:brightness-110 transition">
             <MessageCircle className="h-6 w-6" />
             <div>
@@ -32,8 +32,7 @@ export default function Contact() {
             </div>
           </a>
           <div className="rounded-2xl overflow-hidden ring-1 ring-border aspect-[4/3]">
-            <iframe title="Map" className="w-full h-full" loading="lazy"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=88.6%2C22.8%2C88.7%2C22.9&layer=mapnik" />
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3029.765569719401!2d88.43583268735794!3d22.69778398040247!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f89ed6cdff8c29%3A0xdc9aa1565aab6165!2sVidyasagar%20Ln%2C%20Talbanda%2C%20West%20Bengal%20700110!5e0!3m2!1sen!2sin!4v1785831284798!5m2!1sen!2sin" width="600" height="450" className="border:0;"loading="lazy" />
           </div>
         </div>
 
