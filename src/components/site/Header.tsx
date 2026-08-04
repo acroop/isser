@@ -18,6 +18,7 @@ const NAV = [
       { to: "/gallery", label: "Gallery" },
       { to: "/events", label: "Recent Events" },
       { to: "/archives", label: "Archives" },
+      { to: "/awards", label: "Awards & Honors" },
     ],
   },
   { to: "/contact", label: "Contact" },

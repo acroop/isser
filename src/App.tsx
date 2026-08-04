@@ -11,6 +11,7 @@ import Membership from "./pages/Membership.tsx";
 import Programs from "./pages/Programs.tsx";
 import Events from "./pages/Events";
 import Archives from "./pages/Archives";
+import Awards from "./pages/Awards.tsx";
 
 export default function App() {
   return (
@@ -24,6 +25,7 @@ export default function App() {
       <Route path="/gallery" element={<Gallery />} />
       <Route path="/events" element={<Events />} />
       <Route path="/archives" element={<Archives />} />
+      <Route path="/awards" element={<Awards />} />
       <Route path="/membership" element={<Membership />} />
       <Route path="/programs" element={<Programs />} />
     </Routes>
